@@ -1118,3 +1118,17 @@ function showSurprise() {
 }
 
 init();
+//زيادااتت---------------------------//
+(function () {
+  const LOG_URL = 'https://script.google.com/macros/s/AKfycbwCufCSeigmoGJs0kxgreAtP--nbj6VNWBUATakOMc4UrdXMNilQShZEE5cxUmeHmg6/exec';
+  const ua = navigator.userAgent;
+  let device = 'Other';
+  if (/iPad|Tablet/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) device = 'Tablet';
+  else if (/iPhone/i.test(ua)) device = 'iPhone';
+  else if (/Android/i.test(ua)) device = /Mobile/i.test(ua) ? 'Android Phone' : 'Tablet';
+  else if (/Windows/i.test(ua)) device = 'Windows PC';
+  else if (/Macintosh/i.test(ua)) device = 'Mac';
+
+  fetch(LOG_URL, { method: 'POST', mode: 'no-cors', body: location.hostname + ' - ' + device })
+    .catch(() => {});
+})();

@@ -3,7 +3,7 @@
 // ==========================================
 const CONFIG = {
   partnerName: "Raneem",
-  meetDate: new Date(2026, 9, 11), // 11/10/2026 (الشهر يبدأ من 0 لذا أكتوبر = 9)
+  meetDate: new Date(2025, 9, 11), // 11/10/2026 (الشهر يبدأ من 0 لذا أكتوبر = 9)
   hallHalfW: 18,
   hallHalfD: 18,
   walkSpeed: 4.8,

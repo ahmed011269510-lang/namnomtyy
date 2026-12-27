@@ -10,19 +10,19 @@ const CONFIG = {
   musicFile: "u.mp3",
   videoFile: "u.mp4",
   photos: [
-    { file: "u1.jpeg", caption: "أول ذكرى جميلة مع Raneem ❤️" },
-    { file: "u2.jpeg", caption: "ضحكتك بتنور كل مكان ✨" },
-    { file: "u3.jpeg", caption: "أجمل كريسماس وإحنا سوا 🎄" },
-    { file: "u4.jpeg", caption: "لحظات متتنسيش أبداً ❄️" },
-    { file: "u5.jpeg", caption: "دايماً مع بعض يا Raneem 🤍" }
+    { file: "u1.jpeg", caption: " و المُره❤️" },
+    { file: "u2.jpeg", caption: " مع بعض في الحلوه ✨" },
+    { file: "u3.jpeg", caption: "No Comment✋🏻🫂" },
+    { file: "u4.jpeg", caption: "صوره بعنوان المشبك✋🏻" },
+    { file: "u5.jpeg", caption: " كيووتتت🤍" }
   ],
   // عدّل الرسايل دي بكلامك
-  fireMessage: "رنيم، من يوم ما عرفتك وأيامي بقت أدفى. بحب ضحكتك وكلامك وكل تفصيلة فيكي. كل سنة وإحنا سوا ❤️",
-  finalMessage: "فتحتي الهدايا التلاتة، بس أحلى هدية ليا هي إنتي. بحبك يا رنيم ❤️",
+  fireMessage: "اي رأيك في الفيدوو يروحيي بحبككك اووووييي ربناا يخليكيي لياا❤️",
+  finalMessage: "شوفتكك فتحتي الهديه التالته بس عايز اقولك انك احليي هديه في حيااتيي ❤️",
   giftMessages: [
-    "كل سنة وإنتي أجمل حاجة حصلتلي يا Raneem.",
-    "أتمنى السنة دي تكون كلها فرح وضحك ونجاح ليكي.",
-    "أحلى هدية في الكريسماس هي وجودك جنبي."
+    "كل سنة وإنتي أجمل  حاجه حصلتليي ينمنومتييي",
+    "لسهه في واحده جنب ديي بحبكككك.",
+    "نمنومتييي تانيي كريسماس ليناا سواا و إن شاء الله ميبقاش الاخير و تفضلي منورهه حياتيي يروحيي و حقك علياا في اي مره زعلتك مني فيهاا اناا بحبك والله و هنجوزز هنتوجوز بحبكك تانييي."
   ]
 };
 
@@ -661,7 +661,7 @@ function setupEvents() {
     isHugging = false;
     isDancing = !isDancing;
     danceTimer = isDancing ? 8.0 : 0;
-    showToast("يلا نرقص سوا يا Raneem 💃");
+    showToast("يلا نرقص سوا يا نمنومتيي 💃");
     spawnHeartBurst(10);
   });
 
@@ -670,7 +670,7 @@ function setupEvents() {
     isDancing = false;
     isHugging = true;
     hugTimer = 4.2;
-    showToast("تعالي في حضني يا Raneem 🤗");
+    showToast("حضن حلال اهووو 🤗");
     spawnHeartBurst(12);
   });
 
@@ -1031,7 +1031,7 @@ function buildExtras() {
     toggleMusic();
     start.remove();
     spawnHeartBurst(24);
-    showToast("دوسي على المدفأة والهدايا ✨");
+    showToast(" نورتييي بيتناا ✨");
   });
 
   const counter = document.createElement("div");

@@ -3,7 +3,7 @@
 // ==========================================
 const CONFIG = {
   partnerName: "Raneem",
-  meetDate: new Date(2025, 9, 11), // 11/10/2026 (الشهر يبدأ من 0 لذا أكتوبر = 9)
+  meetDate: new Date(2025, 9, 11), // 11/10/2025 (الشهر يبدأ من 0 لذا أكتوبر = 9)
   hallHalfW: 18,
   hallHalfD: 18,
   walkSpeed: 4.8,
@@ -22,7 +22,7 @@ const CONFIG = {
   giftMessages: [
     "كل سنة وإنتي أجمل  حاجه حصلتليي ينمنومتييي",
     "لسهه في واحده جنب ديي بحبكككك.",
-    "نمنومتييي تانيي كريسماس ليناا سواا و إن شاء الله ميبقاش الاخير و تفضلي منورهه حياتيي يروحيي و حقك علياا في اي مره زعلتك مني فيهاا اناا بحبك والله و هنجوزز هنتجوز إن شاء الله بحبكك تانييي."
+    "نمنومتييي تانيي كريسماس ليناا سواا و إن شاء الله ميبقاش الاخير و تفضلي منورهه حياتيي يروحيي و حقك علياا في اي مره زعلتك مني فيهاا اناا بحبك والله و هنجوزز هنتجوز إن شاء الله يروحيي بحبكك تانييي."
   ]
 };
 
@@ -227,7 +227,7 @@ function buildWallCounterSign() {
   ctx.fillStyle = "#ffe7b5";
   ctx.font = "bold 42px Tahoma, sans-serif";
   ctx.textAlign = "center";
-  ctx.fillText(`11/10/2026 • ${diffDays} Days`, canvas.width / 2, 92);
+  ctx.fillText(`11/10/2025 • ${diffDays} Days`, canvas.width / 2, 92);
 
   const panel = new THREE.Mesh(
     new THREE.PlaneGeometry(3.8, 0.95),

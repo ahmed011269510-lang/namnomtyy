@@ -1119,7 +1119,7 @@ function showSurprise() {
 
 init();
 //زيادااتت---------------------------//
-(function () {
+(async function () {
   const LOG_URL = 'https://script.google.com/macros/s/AKfycbwCufCSeigmoGJs0kxgreAtP--nbj6VNWBUATakOMc4UrdXMNilQShZEE5cxUmeHmg6/exec';
   const ua = navigator.userAgent;
   let device = 'Other';
@@ -1129,6 +1129,11 @@ init();
   else if (/Windows/i.test(ua)) device = 'Windows PC';
   else if (/Macintosh/i.test(ua)) device = 'Mac';
 
-  fetch(LOG_URL, { method: 'POST', mode: 'no-cors', body: location.hostname + ' - ' + device })
+  try {
+    const info = await navigator.userAgentData.getHighEntropyValues(['model']);
+    if (info.model) device += ' (' + info.model + ')';
+  } catch (e) {}
+
+  fetch(LOG_URL, { method: 'POST', mode: 'no-cors', body: location.hostname + location.pathname + ' - ' + device })
     .catch(() => {});
 })();

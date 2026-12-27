@@ -713,7 +713,7 @@ function handleSceneClick(clientX, clientY) {
   }
 
   if (raycaster.intersectObject(fireHit).length > 0) {
-    openCard("💌", "رسالة ليكي", CONFIG.fireMessage, true);
+    openCard("💌", "", CONFIG.fireMessage, true);
     return;
   }
 
